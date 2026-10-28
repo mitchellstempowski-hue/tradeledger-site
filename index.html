@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TradeLedger Bookkeeping — Clean, Job-Costed Books for HVAC &amp; Plumbing Shops, Closed by the 10th</title>
+<meta name="description" content="Bookkeeping built only for HVAC and plumbing shops: reconciled QuickBooks books, margin by job type, and a one-page Owner Scorecard — closed by the 10th every month, or that month is free. Core $399/mo, Trades Ops $649/mo.">
+<meta property="og:title" content="TradeLedger Bookkeeping — Books for HVAC &amp; Plumbing Shops, Closed by the 10th">
+<meta property="og:description" content="Reconciled QuickBooks books, margin by job type, and a one-page Owner Scorecard — closed by the 10th every month, or that month is free. Core $399/mo · Trades Ops $649/mo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tradeledgerbooks.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e1a26'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='27' fill='%23e3c878' text-anchor='middle'%3ETL%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--ink:#0e1a26;--ink2:#132433;--gold:#c8a24a;--gold2:#e3c878;--paper:#f7f4ee;--mut:#5b6b7a;--line:#e4ddcd;--white:#fff}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.6}
+  .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  header{background:var(--ink);color:#fff;padding:22px 5%;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:24px;letter-spacing:.5px}.logo b{color:var(--gold2)}
+  header nav a{color:#dfe6ec;text-decoration:none;margin-left:26px;font-size:15px}
+  header nav a.cta{background:var(--gold);color:var(--ink);padding:10px 18px;border-radius:4px;font-weight:700}
+  .hero{background:linear-gradient(160deg,var(--ink) 0%,var(--ink2) 70%);color:#fff;padding:90px 5% 80px;text-align:left}
+  .hero .wrap{max-width:1060px;margin:0 auto}
+  .kicker{color:var(--gold2);letter-spacing:3px;font-size:13px;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:46px;line-height:1.15;font-weight:400;max-width:820px}
+  .hero h1 em{color:var(--gold2);font-style:normal}
+  .hero p.sub{font-size:20px;color:#c9d4dd;max-width:680px;margin:24px 0 34px}
+  .btn{display:inline-block;background:var(--gold);color:var(--ink);padding:16px 30px;border-radius:4px;text-decoration:none;font-weight:700;font-size:17px}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid #5b7186;margin-left:12px}
+  .hero .micro{margin-top:18px;font-size:14px;color:#93a5b4}
+  section{padding:74px 5%} .wrap{max-width:1060px;margin:0 auto}
+  h2{font-size:32px;font-weight:400;margin-bottom:14px}
+  .lede{color:var(--mut);font-size:18px;max-width:720px;margin-bottom:38px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:30px}
+  .card h3{font-size:20px;margin-bottom:10px}.card p{color:var(--mut);font-size:16px}
+  .pain{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .pain li{margin:0 0 12px 20px;color:#33424f;font-size:17px}
+  .price .card{text-align:left}.price .amt{font-size:42px;color:var(--ink)}.price .amt span{font-size:17px;color:var(--mut)}
+  .price .hero-tier{border:2px solid var(--gold)}
+  .badge{display:inline-block;background:var(--gold);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:1px;padding:4px 10px;border-radius:3px;text-transform:uppercase;margin-bottom:12px}
+  .price ul{margin:14px 0 0 18px;color:#33424f;font-size:15.5px}.price li{margin-bottom:7px}
+  .guarantee{background:var(--ink);color:#fff}.guarantee h2{color:#fff}.guarantee p{color:#c9d4dd;font-size:18px;max-width:760px}
+  .guarantee b{color:var(--gold2)}
+  .steps .card h3{color:var(--ink)} .steps .num{font-size:30px;color:var(--gold);font-family:Georgia,serif}
+  .sample{background:var(--white);border:1px dashed var(--gold);border-radius:8px;padding:30px}
+  .sample table{width:100%;border-collapse:collapse;font-size:15.5px}
+  .sample td,.sample th{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left}
+  .sample th{color:var(--mut);font-weight:600}
+  .faq details{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin-bottom:12px}
+  .faq summary{font-size:17px;cursor:pointer}.faq p{color:var(--mut);margin-top:8px}
+  footer{background:var(--ink);color:#93a5b4;padding:44px 5%;font-size:14px}
+  footer .wrap{max-width:1060px;margin:0 auto}
+  /* Premium polish */
+  html{scroll-behavior:smooth}
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  ::selection{background:var(--gold2);color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  section[id]{scroll-margin-top:80px}
+  header{border-bottom:1px solid rgba(200,162,74,.35)}
+  header nav a{transition:color .15s ease}
+  header nav a:hover{color:var(--gold2)}
+  header nav a.cta{transition:all .15s ease}
+  header nav a.cta:hover{background:var(--gold2);color:var(--ink)}
+  .hero{background:radial-gradient(900px 480px at 85% -10%,rgba(200,162,74,.20),rgba(200,162,74,0) 60%),linear-gradient(160deg,var(--ink) 0%,var(--ink2) 70%);padding:104px 5% 92px}
+  .hero h1{font-size:50px;letter-spacing:-.5px}
+  .kicker::before{content:"";display:inline-block;width:34px;height:1px;background:var(--gold);vertical-align:middle;margin-right:12px}
+  .btn{box-shadow:0 6px 18px rgba(14,26,38,.20);letter-spacing:.2px;transition:all .18s ease}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(14,26,38,.24);filter:brightness(1.05)}
+  .btn.ghost{box-shadow:none}
+  .btn.ghost:hover{border-color:var(--gold2);color:var(--gold2);filter:none}
+  section{padding:84px 5%}
+  h2{letter-spacing:-.3px}
+  .card{border-radius:12px;padding:32px;box-shadow:0 1px 2px rgba(14,26,38,.04),0 10px 26px rgba(14,26,38,.05);transition:transform .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(14,26,38,.05),0 18px 36px rgba(14,26,38,.09)}
+  .pain li::marker{color:var(--gold)}
+  .price .amt{font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+  .price .hero-tier{box-shadow:0 14px 36px rgba(200,162,74,.20),0 4px 12px rgba(14,26,38,.06)}
+  .price .hero-tier:hover{box-shadow:0 18px 42px rgba(200,162,74,.26),0 6px 14px rgba(14,26,38,.08)}
+  .guarantee{border-top:3px solid var(--gold)}
+  .sample{box-shadow:0 1px 2px rgba(14,26,38,.04),0 10px 26px rgba(14,26,38,.05);overflow-x:auto}
+  .sample table{font-variant-numeric:tabular-nums}
+  .faq details{transition:border-color .15s ease,box-shadow .15s ease}
+  .faq details:hover{border-color:var(--gold)}
+  .faq details[open]{border-color:var(--gold);box-shadow:0 8px 22px rgba(14,26,38,.06)}
+  .faq summary::marker{color:var(--gold)}
+  .referral{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .referral .kicker{color:var(--gold);margin-bottom:14px}
+  .terms{list-style:none;margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px 26px}
+  .terms li{color:var(--mut);font-size:15px}
+  .terms b{color:var(--ink)}
+  footer{border-top:1px solid rgba(200,162,74,.4)}
+  @media(max-width:700px){.hero{padding:64px 5% 56px}.hero h1{font-size:34px}header nav a:not(.cta){display:none}section{padding:56px 5%}h2{font-size:27px}.hero .btn{display:block;text-align:center;margin:0 0 12px}.sample table{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Trade<b>Ledger</b> <span class="sans" style="font-size:13px;color:#93a5b4;letter-spacing:2px">BOOKKEEPING</span></div>
+  <nav class="sans"><a href="#what">What you get</a><a href="#pricing">Pricing</a><a href="#diagnostic">Diagnostic</a><a href="#referrals">Referrals</a><a href="#faq">FAQ</a><a class="cta" href="#diagnostic">Start with the Diagnostic</a></nav>
+</header>
+
+<div class="hero"><div class="wrap">
+  <div class="kicker sans">Bookkeeping for HVAC &amp; Plumbing Shops Only</div>
+  <h1>Know exactly which jobs make you money — <em>by the 10th of every month.</em></h1>
+  <p class="sub">Reconciled QuickBooks books, margin by job type, and a one-page Owner Scorecard your CPA will thank you for. Closed by the 10th, every month — or that month is free.</p>
+  <a class="btn sans" href="#diagnostic">Get the $199 Books Diagnostic</a>
+  <a class="btn ghost sans" href="#sample">See a sample Scorecard</a>
+  <p class="micro sans">Diagnostic fee credited in full toward cleanup if you move forward. No calls required — everything async, with a recorded walkthrough.</p>
+</div></div>
+
+<section class="pain"><div class="wrap">
+  <h2>The seven leaks we find in almost every shop's books</h2>
+  <p class="lede">If any of these sound familiar, your books aren't telling you the truth about your jobs:</p>
+  <ul>
+    <li>All revenue dumped into one account — service, installs, and maintenance plans blurred together</li>
+    <li>Job costs trapped in ServiceTitan / Housecall Pro / Jobber, synced to QuickBooks as one summary line</li>
+    <li>Materials expensed instead of tracked, so install margins are a guess</li>
+    <li>Personal and business spending commingled</li>
+    <li>Receivables aging unmanaged — change orders invoiced late or never</li>
+    <li>Maintenance-plan revenue never deferred, so good months look better than they are</li>
+    <li>No real monthly close — the first true numbers arrive at tax time</li>
+  </ul>
+</div></section>
+
+<section id="what"><div class="wrap">
+  <h2>What lands in your inbox, every month, by the 10th</h2>
+  <p class="lede">Nationals send statements. Owners don't run shops on statements. You get answers:</p>
+  <div class="grid">
+    <div class="card"><h3>Reconciled books, in your QuickBooks</h3><p>Every bank, card, and loan account reconciled — not just categorized. Your books stay in your QBO, portable and yours, always.</p></div>
+    <div class="card"><h3>The Owner Scorecard</h3><p>One page: cash and 30-day outlook, revenue by line, gross margin by job type, receivables over 30 days by name, bills due in 14 days, and your top 5 / bottom 5 jobs by margin.</p></div>
+    <div class="card"><h3>A 5-minute recorded walkthrough</h3><p>No standing meeting. A short video that tells you what changed, what needs a decision, and where the money went — watch it from the truck.</p></div>
+    <div class="card"><h3>Job costing that tells the truth</h3><p>Costs tagged by job from your field-service sync, with labor fully burdened — wages, payroll taxes, and comp — so margins don't lie.</p></div>
+    <div class="card"><h3>Receivables &amp; bills, watched</h3><p>On Trades Ops: AR aging with follow-up on stale invoices, and bill-pay prep your way — you approve every payment. Nothing moves without you.</p></div>
+    <div class="card"><h3>A year-end packet your CPA loves</h3><p>Reconciliations, loan and asset schedules, 1099 data, sales-tax summaries — the handoff that makes tax season fast and cheap.</p></div>
+  </div>
+</div></section>
+
+<section id="sample"><div class="wrap">
+  <h2>Sample Owner Scorecard</h2>
+  <p class="lede">Fictional shop, real format. This is page one of every client's month.</p>
+  <div class="sample">
+    <p class="sans" style="color:var(--gold);font-weight:700;letter-spacing:1px;font-size:13px">SAMPLE — GREAT LAKES COMFORT HEATING &amp; COOLING (FICTIONAL) — SEPTEMBER</p>
+    <table>
+      <tr><th>Cash on hand</th><td>$86,240</td><th>AR over 30 days</th><td>$19,870 (6 invoices)</td></tr>
+      <tr><th>Revenue — Service</th><td>$61,300 · 44% margin</td><th>Revenue — Installs</th><td>$88,900 · 31% margin</td></tr>
+      <tr><th>Revenue — Maintenance plans</th><td>$7,450 (deferred correctly)</td><th>AP due in 14 days</th><td>$12,310</td></tr>
+      <tr><th>Best job</th><td>Ruud 5-ton changeout, +$2,940 margin</td><th>Weakest job</th><td>Furnace swap #2214, −$610 (callback labor)</td></tr>
+    </table>
+    <p style="margin-top:14px;color:var(--mut)">Full sample packet available with the Diagnostic. Prepared from client-provided records for management use. Unaudited — no assurance.</p>
+  </div>
+</div></section>
+
+<section id="pricing" class="price"><div class="wrap">
+  <h2>Flat pricing. No hourly meter. No surprises.</h2>
+  <p class="lede">Cleanup is always quoted separately and fixed — after a diagnostic, never sight-unseen, never folded into month one.</p>
+  <div class="grid">
+    <div class="card"><h3>Core Books</h3><div class="amt">$399<span>/mo</span></div>
+      <ul><li>Up to 3 bank/card accounts, ~150 transactions/mo</li><li>Monthly close by the 10th</li><li>P&amp;L, balance sheet, cash flow</li><li>Owner Scorecard + recorded walkthrough</li><li>Year-end CPA packet</li></ul></div>
+    <div class="card hero-tier"><span class="badge sans">Most shops choose this</span><h3>Trades Ops</h3><div class="amt">$649<span>/mo</span></div>
+      <ul><li>Everything in Core</li><li>Job costing by service / install from your FSM sync</li><li>AR aging + invoice follow-up</li><li>Bill-pay prep (you approve every payment)</li><li>Payroll coordination through Gusto (you approve every run)</li><li>Sales-tax worksheet prep</li></ul></div>
+    <div class="card"><h3>Cleanup / Catch-Up</h3><div class="amt">$200–$250<span> per month behind</span></div>
+      <ul><li>$750 minimum, fixed quote after diagnostic</li><li>Months behind, unreconciled accounts, mystery balances — fixed before monthly service starts</li><li>Onboarding setup $250–$500, credited against cleanup when both apply</li></ul></div>
+  </div>
+</div></section>
+
+<section class="guarantee"><div class="wrap">
+  <h2>The close-by-the-10th guarantee</h2>
+  <p>If we don't deliver your close by the <b>10th business day</b> as specified — with your documents in by the 3rd — <b>that month is free.</b> A deliverable guarantee, in writing, in your engagement letter. Not a taste guarantee. A date.</p>
+</div></section>
+
+<section id="diagnostic" class="steps"><div class="wrap">
+  <h2>Start with the Books Diagnostic — $199</h2>
+  <p class="lede">A bounded review of your QuickBooks file: how far behind you are, what's unreconciled, your top errors, and a job-costing check. Delivered as a one-page findings sheet with a fixed cleanup quote and a monthly quote. <b>The $199 is credited in full toward cleanup</b> if you move forward. Free for CPA-referred and warm-introduction clients.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Answer 6 questions</h3><p>Trade, revenue band, QuickBooks?, field-service app?, months behind?, number of accounts. Two minutes.</p></div>
+    <div class="card"><div class="num">2</div><h3>Get your findings</h3><p>One page, plus a short recorded walkthrough of what we found and what it costs to fix — fixed numbers, no range games.</p></div>
+    <div class="card"><div class="num">3</div><h3>Sign and start online</h3><p>Engagement letter e-signed, card on file, onboarding checklist kicks off. First close inside 30 days. No sales call required at any step.</p></div>
+  </div>
+  <p style="margin-top:30px"><a class="btn sans" href="https://buy.stripe.com/28E5kF68S9ykb3VdqdbjW03">Book my Diagnostic — $199</a></p>
+  <p class="sans" style="color:var(--mut);font-size:14px;margin-top:12px">Secure checkout via Stripe. Already know you want monthly books? Start <a href="https://buy.stripe.com/eVq00l7cW25Sfkb71PbjW04">Core ($399/mo)</a> or <a href="https://buy.stripe.com/14A9AVbtcfWIgofdqdbjW05">Trades Ops ($649/mo)</a> directly — engagement letter and onboarding follow by email.</p>
+</div></section>
+
+<section id="referrals" class="steps referral"><div class="wrap">
+  <div class="kicker sans">Client Referral Program</div>
+  <h2>Clients get $200 for every shop they send us</h2>
+  <p class="lede">Know another HVAC or plumbing shop whose books are a mess? Send them our way with your personal referral code. When they sign and pay their first month, a $200 credit lands on your account. Plain terms, in writing, in every engagement letter. Good books are contagious.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Get your code</h3><p>Every client gets a personal referral code and link at onboarding. It's yours alone.</p></div>
+    <div class="card"><div class="num">2</div><h3>Share it however you like</h3><p>Text it, email it, or just mention us and pass the code along. The shop you refer gives us your code when they book their Diagnostic or sign up.</p></div>
+    <div class="card"><div class="num">3</div><h3>The credit lands</h3><p>Once they've signed and paid their first monthly invoice, we apply the $200 credit to your account — it shows on your next invoice, and we'll tell you it landed.</p></div>
+  </div>
+  <ul class="terms sans">
+    <li><b>$200 per signed referral</b> — no limit on how many shops you can refer.</li>
+    <li><b>Credit, not cash</b> — applies to TradeLedger bookkeeping fees only; it can't be cashed out, refunded, or transferred.</li>
+    <li><b>Paying clients only</b> — no credit for names, leads, or introductions that don't become paying clients.</li>
+    <li><b>No self-referrals</b> — and one credit per new client, to the code given at signup.</li>
+    <li><b>Earned credits are always honored</b>, even if the program changes later; if a referred client's first payment is refunded or charged back, the credit is reversed.</li>
+    <li><b>Your code never changes their price</b> — the shop you refer gets our normal pricing and terms.</li>
+  </ul>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <h2>Straight answers</h2>
+  <details><summary>Are you CPAs?</summary><p>No — and we say so everywhere. TradeLedger is a bookkeeping and back-office service. We do not prepare or file income-tax returns, give tax advice, or represent clients before the IRS. Your CPA keeps tax and advisory; we make their job fast and cheap — which is why CPAs refer clients to us.</p></details>
+  <details><summary>Do you file my sales tax or run my payroll?</summary><p>We prepare the sales-tax worksheet; filing stays with you or your CPA at launch. Payroll is coordinated through Gusto — Gusto calculates, files, and remits; you approve every single run. We never hold client funds and never sign for a client.</p></details>
+  <details><summary>What do my reports mean, legally?</summary><p>Every report is labeled: prepared from client-provided records for management use. Unaudited — no assurance expressed. They're decision tools for you and clean inputs for your CPA, not audited statements.</p></details>
+  <details><summary>How do you access my accounts?</summary><p>QuickBooks accountant invite under our own identity (never your password), view-only bank access where your bank supports it, multi-factor authentication everywhere, and a written information security plan. Your books live in your QBO and leave with you if you ever leave us.</p></details>
+  <details><summary>What if I'm months behind?</summary><p>That's the most common starting point. The Diagnostic counts the months and the damage, then cleanup is quoted fixed at $200–$250 per month behind ($750 minimum) — paid as its own project before monthly service starts.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p>TradeLedger Bookkeeping is a bookkeeping and back-office service operated by MS ECOM LLC, Michigan. We are not a CPA firm and do not use the titles CPA, certified, public, or registered accountant. We do not prepare or file income-tax returns, provide tax or legal advice, perform audits, reviews, compilations, or other attest/assurance services, or represent clients before tax authorities. All financial reports are prepared from client-provided records for management use only — unaudited, no assurance expressed.</p>
+  <p style="margin-top:12px">© 2026 MS ECOM LLC · TradeLedger Bookkeeping</p>
+</div></footer>
+</body>
+</html>
