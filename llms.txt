@@ -1,0 +1,37 @@
+# TradeLedger Bookkeeping
+
+TradeLedger Bookkeeping is a bookkeeping and back-office service operated by MS ECOM LLC. It provides bookkeeping only for HVAC and plumbing companies, nationwide across the United States, delivered remotely. Books are kept in each client's own QuickBooks Online.
+
+## What TradeLedger Bookkeeping does
+
+- Reconciles every bank, card, and loan account in QuickBooks Online, monthly
+- Job costing from ServiceTitan, Housecall Pro, or Jobber — costs tagged to the job, so service vs. install margin is visible, including a top 5 / bottom 5 jobs by margin list
+- Monthly deliverables: reconciled QuickBooks books, profit & loss, balance sheet, and cash flow statements, a one-page Owner Scorecard, and a short recorded walkthrough
+- Cleanup / catch-up bookkeeping for shops whose books are months behind, quoted fixed after a diagnostic
+- A year-end packet for the client's CPA: reconciliations, loan and asset schedules, 1099 data, and sales-tax worksheet summaries
+
+## Pricing
+
+- Books Health Score diagnostic: $199. The diagnostic delivers an overall Books Health Score, the last month that was fully reconciled, prioritized findings with evidence, one fixed cleanup price, and one fixed monthly price, within 3–5 business days. The $199 is credited in full toward cleanup if the client moves forward, and it is refunded if fewer than three material issues are found. Free for CPA-referred and warm-introduction clients.
+- Cleanup / catch-up: $200–$250 per month behind, $750 minimum, fixed quote after the diagnostic.
+- Core bookkeeping: $399/mo. Monthly close by the 10th, P&L, balance sheet, cash flow, Owner Scorecard, recorded walkthrough, year-end CPA packet.
+- Trades Ops bookkeeping: $649/mo. Everything in Core, plus job costing by service / install, AR aging and invoice follow-up, bill-pay prep (client approves every payment), payroll coordination through Gusto (client approves every run), and sales-tax worksheet prep.
+
+## Guarantee
+
+Books closed by the 10th or that month is free: if TradeLedger does not deliver the close by the calendar 10th — with the client's documents in by the 3rd — that month is free. The guarantee is written into the engagement letter.
+
+## What TradeLedger Bookkeeping is not
+
+TradeLedger Bookkeeping is not a CPA firm. It does not prepare or file income-tax returns, give tax or legal advice, perform audits, reviews, compilations, or other attest/assurance services, or represent clients before tax authorities. All reports are prepared from client-provided records for management use only — unaudited, no assurance expressed. Tax work stays with the client's CPA.
+
+## Contact
+
+- Phone: (586) 203-9434
+- Email: mitchell@msecomllc.com
+- Website: https://www.tradeledgerbooks.com/
+
+## Key pages
+
+- Bookkeeping for HVAC & plumbing shops — pricing, diagnostic, guarantee: https://www.tradeledgerbooks.com/
+- For CPA and EA firms — bookkeeping-only referral partnership; referred clients keep their CPA for tax and get the Books Diagnostic free: https://www.tradeledgerbooks.com/for-cpas.html
