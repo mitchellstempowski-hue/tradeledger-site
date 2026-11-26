@@ -14,6 +14,7 @@ TradeLedger Bookkeeping is a bookkeeping and back-office service operated by MS 
 
 - Books Health Score diagnostic: $199. The diagnostic delivers an overall Books Health Score, the last month that was fully reconciled, prioritized findings with evidence, one fixed cleanup price, and one fixed monthly price, within 3–5 business days. The $199 is credited in full toward cleanup if the client moves forward, and it is refunded if fewer than three material issues are found. Free for CPA-referred and warm-introduction clients.
 - Cleanup / catch-up: $200–$250 per month behind, $750 minimum, fixed quote after the diagnostic.
+- Catch-Up Sprint (flat-price catch-up, https://www.tradeledgerbooks.com/sprint.html): $750 flat for up to 3 months behind, $1,450 flat for 4–6 months behind, $2,400 flat for 7–12 months behind; more than 12 months behind is priced flat in writing after the diagnostic. Every back month is reconciled within 10 business days of view-only QuickBooks access plus complete statements, or the Sprint fee is refunded in full (or the work is finished free — the client's choice). If the real months behind differ from the band bought, the client tops up the printed difference or takes a full refund; if behind less, the difference is refunded down. The $199 diagnostic is credited in full toward the Sprint.
 - Core bookkeeping: $399/mo. Monthly close by the 10th, P&L, balance sheet, cash flow, Owner Scorecard, recorded walkthrough, year-end CPA packet.
 - Trades Ops bookkeeping: $649/mo. Everything in Core, plus job costing by service / install, AR aging and invoice follow-up, bill-pay prep (client approves every payment), payroll coordination through Gusto (client approves every run), and sales-tax worksheet prep.
 
@@ -35,3 +36,4 @@ TradeLedger Bookkeeping is not a CPA firm. It does not prepare or file income-ta
 
 - Bookkeeping for HVAC & plumbing shops — pricing, diagnostic, guarantee: https://www.tradeledgerbooks.com/
 - For CPA and EA firms — bookkeeping-only referral partnership; referred clients keep their CPA for tax and get the Books Diagnostic free: https://www.tradeledgerbooks.com/for-cpas.html
+- The Catch-Up Sprint — flat printed catch-up prices ($750 / $1,450 / $2,400), caught up in 10 business days or the fee is refunded: https://www.tradeledgerbooks.com/sprint.html
