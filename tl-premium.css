@@ -23,3 +23,52 @@ main th{background:#faf6ec}
 main hr{border-top:1px solid var(--line);margin:34px 0}
 @media (max-width:640px){main .wrap{padding:30px 20px;border-radius:12px}main h2{margin-top:32px}}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition-duration:.01ms !important}}
+
+/* ============================================================
+   Elevation layer — 2026-12-23 pass 2 (S&P-500 benchmark)
+   Benchmark: design-premium-pass-2026-12-23/benchmark.md
+   Presentation only: rhythm, type scale, elevation tiers,
+   button physics, footer surface. No copy or claims.
+   ============================================================ */
+:root{
+  --tl-shadow-1:0 1px 2px rgba(14,26,38,.05),0 16px 34px -16px rgba(14,26,38,.18);
+  --tl-shadow-2:0 2px 4px rgba(14,26,38,.05),0 34px 60px -24px rgba(14,26,38,.26);
+  --tl-ease:cubic-bezier(.22,1,.36,1);
+}
+
+/* ---- Rhythm: sections breathe on an even scale ---- */
+section{padding:104px 5%}
+@media (max-width:720px){section{padding:64px 5%}}
+
+/* ---- Hero: benchmark scale ---- */
+.hero{padding:124px 5% 108px}
+@media (max-width:720px){.hero{padding:84px 5% 72px}}
+.hero h1{font-size:clamp(2.75rem,5.9vw,4.05rem);line-height:1.05;letter-spacing:-.018em}
+.hero .lede{font-size:19px;line-height:1.65}
+.kicker{font-weight:700}
+
+/* ---- Section headings: one scale ---- */
+section h2{font-size:clamp(1.85rem,3.9vw,2.65rem);line-height:1.12;letter-spacing:-.015em}
+
+/* ---- Buttons: physical hover, real ghost secondary ---- */
+.btn{transition:transform .25s var(--tl-ease),box-shadow .25s var(--tl-ease),background .25s var(--tl-ease),border-color .25s var(--tl-ease),color .25s var(--tl-ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(14,26,38,.38)}
+.btn:active{transform:translateY(0)}
+.btn.ghost:hover{border-color:var(--gold2);color:var(--gold2);box-shadow:none}
+
+/* ---- Elevation tiers ---- */
+.card{box-shadow:var(--tl-shadow-1)}
+.card.hero-tier{box-shadow:var(--tl-shadow-2)}
+.guarantee{box-shadow:var(--tl-shadow-2)}
+@media (hover:hover) and (pointer:fine){
+  .card{transition:transform .3s var(--tl-ease),box-shadow .3s var(--tl-ease)}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--tl-shadow-2)}
+}
+
+/* ---- Stat numerals: typeset trust ---- */
+.num{font-size:44px;line-height:1.08;letter-spacing:-.01em}
+
+/* ---- Footer: designed surface ---- */
+footer{padding:64px 5% 56px;line-height:1.75}
+footer a{transition:color .2s var(--tl-ease)}
+footer a:hover{color:var(--gold2)}
