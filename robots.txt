@@ -1,39 +1,53 @@
 # Search engines and AI search crawlers are explicitly welcome on this site.
+# The free guide PDF stays behind its email gate: pages open, PDF disallowed for every bot.
+
 User-agent: GPTBot
 Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: Applebot-Extended
 Allow: /
-
-User-agent: Meta-ExternalAgent
-Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: CCBot
 Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /tradeledger-bookkeeping-guide.pdf
 
 User-agent: *
 Allow: /
